@@ -15,8 +15,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "LuxeResorts - Private Vacation Resorts",
-  description: "Discover and book exclusive private resorts for your dream vacation",
+  title: "Qatar Airways - Book Flights Online",
+  description: "Book flights with Qatar Airways. Experience world-class service to over 160 destinations worldwide.",
 };
 
 export default function RootLayout({
